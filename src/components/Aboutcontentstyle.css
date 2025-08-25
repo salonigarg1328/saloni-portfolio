@@ -1,0 +1,63 @@
+.about{
+    width: 100%;
+    margin: 3rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 100%;
+}
+
+.about .left{
+    text-align: center;
+    margin: auto;
+    padding: 1rem;
+    max-width: 350px;
+}
+
+.about .left h3{
+    margin: 1.2rem 0;
+    color: #FFF;
+    font-weight: 0.5rem;
+}
+
+.about .right{
+    max-width: 600px;
+}
+
+.right .img-container {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+}
+
+/* Common style for images */
+.right .img {
+    width: 100%;
+    border: 2px solid #333;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    display: block;
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Front image (React1) → shifted slightly to the left */
+.img-stack.top {
+    position: absolute;
+    top: 50;
+    width:90%;
+    left: -40px;   /* Shift to the left */
+    
+    z-index: 10;
+    transform: scale(1); /* Make front image slightly bigger */
+}
+
+/* Back image (React2) → stays in original position */
+.img-stack.bottom {
+    position: relative;
+    z-index: 7;
+    opacity: 0.9; /* Slight transparency for depth effect */
+}
+
+

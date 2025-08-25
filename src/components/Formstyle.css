@@ -1,0 +1,31 @@
+label {
+    color: #fff;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 4rem 1rem;
+    margin: auto;
+    max-width: 600px;
+}
+
+form input,
+form textarea {
+    margin-bottom: 1rem;
+    padding: 10px 18px;
+    font-size: 1.2rem;
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent white */
+    border: 1px solid #f4f4f4;
+    border-radius: 5px;
+    color: #fff;  /* ✅ Make typed text visible */
+    outline: none;
+}
+
+/* Placeholder color for better readability */
+form input::placeholder,
+form textarea::placeholder {
+    color: #ccc;   /* ✅ Light grey placeholder */
+}
